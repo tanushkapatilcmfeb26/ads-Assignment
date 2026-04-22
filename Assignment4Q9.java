@@ -1,0 +1,23 @@
+package com.pgcp.feb26;
+import java.util.*;
+public class Assignment4Q9 {
+
+	    static class Node {
+	        int data;
+	        Node left, right;
+	        Node(int d) { data = d; }
+	    }
+
+	    static void levelOrder(Node root) {
+	        Queue<Node> q = new LinkedList<>();
+	        q.add(root);
+
+	        while (!q.isEmpty()) {
+	            Node temp = q.poll();
+	            System.out.print(temp.data + " ");
+
+	            if (temp.left != null) q.add(temp.left);
+	            if (temp.right != null) q.add(temp.right);
+	        }
+	    }
+	}
